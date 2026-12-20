@@ -14,7 +14,7 @@ export interface MyRefreshTokenPayload extends JwtPayload {
   _id: string;
 }
 
-async function isUser_loggedIn(
+export async function verifyJWT(
   req: Request,
   res: Response,
   next: NextFunction

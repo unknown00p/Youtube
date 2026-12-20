@@ -41,6 +41,7 @@ async function uploadVideo_service({
   visibility,
   public_id,
 }: IUploadVideoData) {
+  
   const upload = await Video.create({
     video_url,
     thumbnail_url,
